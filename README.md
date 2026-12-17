@@ -1,4 +1,4 @@
-:::writing{variant="document" id="58321"}
+
 # 🎟️ EventSphere — Event Booking Platform
 
 **A Full-Stack Event Discovery & Booking Application | React · Vite · Node.js · Express**
